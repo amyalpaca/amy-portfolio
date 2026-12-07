@@ -3,6 +3,33 @@ html, body {
     height: 100%;
 }
 
+/* Reset the box-model */
+div {
+  box-sizing: border-box;
+}
+/* Pass down the box-sizing property */
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+/* Example usage */
+.box {
+  display: inline-block;
+  width: 120px;
+  height: 120px;
+  padding: 8px;
+  margin: 8px;
+  background: #F24333;
+  color: white;
+  border: 1px solid #BA1B1D;
+  border-radius: 4px;
+}
+/* Override the box-sizing property */
+.content-box {
+  box-sizing: content-box;
+}
+
 nav {
     height: 3rem;
     position: sticky;
