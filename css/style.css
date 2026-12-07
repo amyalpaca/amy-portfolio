@@ -1,13 +1,24 @@
-body {
-    background-color: grey;
+html, body {
+    background-color: #C1C0C2;
+    height: 100%;
 }
 
-
 nav {
+    height: 3rem;
     position: sticky;
     top: 0;
     display: flex;
     justify-content: space-around;
     align-items: center;
-    background-color: aliceblue;
+    background-color: #F5E9E7;
+}
+
+main {
+    height: 100%;
+}
+
+.hero1 {
+    background-image: url(../images/alpacas-cute.png);
+    background-size: cover;
+    height: 100%;
 }
