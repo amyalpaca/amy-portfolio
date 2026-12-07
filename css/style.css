@@ -1,6 +1,8 @@
 html, body {
     background-color: #C1C0C2;
     height: 100%;
+    margin: 0;
+    padding: 0;
 }
 
 /* Reset the box-model */
@@ -31,13 +33,14 @@ div {
 }
 
 nav {
-    height: 3rem;
+    height: 4rem;
     position: sticky;
     top: 0;
     display: flex;
     justify-content: space-around;
     align-items: center;
     background-color: #F5E9E7;
+    width: 100%;
 }
 
 main {
@@ -48,4 +51,17 @@ main {
     background-image: url(../images/alpacas-cute.png);
     background-size: cover;
     height: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.nameplate {
+    background-color: #8A9DB1;
+    height: 30%;
+    width: 70%;
+    position: relative;
+    top: 5rem;
+    
 }
