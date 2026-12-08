@@ -63,5 +63,7 @@ main {
     width: 70%;
     position: relative;
     top: 5rem;
-    
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
