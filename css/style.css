@@ -53,7 +53,7 @@ main {
     height: 100%;
 }
 
-.aboutme {
+#aboutme {
     background-image: url(../images/alpacas-cute.png);
     background-size: cover;
     height: 100%;
@@ -74,7 +74,7 @@ main {
     align-items: center;
 }
 
-.skills {
+#skills {
   height: 100%;
   display: flex;
     justify-content: center;
