@@ -1,8 +1,13 @@
 html, body {
     background-color: #C1C0C2;
-    height: 100%;
+    height: 100vh;
     margin: 0;
     padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
 }
 
 /* Reset the box-model */
@@ -41,17 +46,18 @@ nav {
     align-items: center;
     background-color: #F5E9E7;
     width: 100%;
+    z-index: 100;
 }
 
 main {
     height: 100%;
 }
 
-.hero1 {
+.aboutme {
     background-image: url(../images/alpacas-cute.png);
     background-size: cover;
     height: 100%;
-    position: relative;
+    /* position: relative; */
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -61,9 +67,15 @@ main {
     background-color: #8A9DB1;
     height: 30%;
     width: 70%;
-    position: relative;
-    top: 5rem;
+    /* position: relative;
+    top: 5rem; */
     display: flex;
     justify-content: center;
     align-items: center;
+}
+
+.skills {
+  height: 100%;
+  display: flex;
+    justify-content: center;
 }
