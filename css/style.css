@@ -105,3 +105,11 @@ main {
   align-items: center;
   justify-content: center;
 }
+
+#skills {
+  height: 150vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
