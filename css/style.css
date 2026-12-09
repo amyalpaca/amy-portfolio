@@ -1,5 +1,5 @@
 html, body {
-    background-color: #C1C0C2;
+    background: linear-gradient(180deg, #eeeeee 0%, #bdbdbd 100%);
     min-height: 100vh;
     margin: 0;
     padding: 0;
@@ -81,11 +81,6 @@ main {
     padding: 2rem;
 }
 
-#skills {
-  height: 100%;
-  display: flex;
-    justify-content: center;
-}
 
 .nameplate img {
   height: 100%;
@@ -106,10 +101,26 @@ main {
   justify-content: center;
 }
 
+
 #skills {
-  height: 150vh;
+  height: 100vh;
   display: flex;
   flex-direction: column;
-  align-items: center;
   justify-content: flex-start;
+  width: 100%;
+  align-items: center;
+}
+
+.boxes-of-skills {
+  display: flex;
+  flex-direction: row;
+
+}
+
+.skillbox {
+  background-color: ECC5C6;
+  border: black 4px solid;
+  display: flex;
+  flex-grow: 1;
+
 }
