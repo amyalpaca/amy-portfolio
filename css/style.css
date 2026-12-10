@@ -101,6 +101,14 @@ main {
   justify-content: center;
 }
 
+.afterschool {
+  display: flex;
+  justify-content: space-between;
+  flex: 1;
+  margin: 3rem;
+  align-items: stretch;
+}
+
 
 #skills {
   height: 100vh;
@@ -137,6 +145,7 @@ main {
 #experience {
   display: flex;
   flex-direction: column;
+  flex: 2;
 }
 
 .experience-box {
@@ -146,8 +155,20 @@ main {
 #extracirriculars {
   display: flex;
   flex-direction: column;
+  flex: 1;
+  height: 100%;
+}
+
+.extracirriculars-line {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
 }
 
 .extracirriculars-box {
-  border:2px solid #bdbdbd;
+  display: flex;
+  border:2px solid black;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
 }
