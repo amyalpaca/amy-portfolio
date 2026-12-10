@@ -46,7 +46,7 @@ nav {
     display: flex;
     justify-content: space-around;
     align-items: center;
-    background-color: #F5E9E7;
+    background-color: rgba(245, 233, 231, 0.8);
     width: 100%;
     z-index: 100;
 }
@@ -140,5 +140,14 @@ main {
 }
 
 .experience-box {
-  
+  border:2px solid #BA1B1D;
+}
+
+#extracirriculars {
+  display: flex;
+  flex-direction: column;
+}
+
+.extracirriculars-box {
+  border:2px solid #bdbdbd;
 }
