@@ -107,8 +107,9 @@ main {
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
-  width: 100%;
+  width: 80%;
   align-items: center;
+  border-bottom: 3px solid black;
 }
 
 .boxes-of-skills {
@@ -116,6 +117,8 @@ main {
   flex-direction: row;
   width: 100%;
   justify-content: space-around;
+  flex: 1;
+  margin: 1rem;
 }
 
 .skillbox {
@@ -131,3 +134,11 @@ main {
   justify-content: flex-start;
 }
 
+#experience {
+  display: flex;
+  flex-direction: column;
+}
+
+.experience-box {
+  
+}
