@@ -172,6 +172,7 @@ section{
 /* Slideshow container */
 .slideshow-container {
   max-width: 1000px;
+  height: 50vh;
   position: relative;
   margin: auto;
 }
