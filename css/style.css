@@ -96,14 +96,6 @@ section{
   justify-content: center;
 }
 
-/* .afterschool {
-  display: flex;
-  justify-content: space-between;
-  flex: 1;
-  margin: 3rem;
-  align-items: stretch;
-} */
-
 
 #skills {
   height: 100%;
@@ -140,29 +132,38 @@ section{
   display: flex;
   flex-direction: column;
   flex: 2;
+  align-items: center;
 }
 
 .experience-box {
   border:2px solid #BA1B1D;
+  width: 80%;
+  display: flex;
+  justify-content: center;
+  margin: 2rem;
 }
 
-/* #extracirriculars {
+#extracirriculars {
   display: flex;
   flex-direction: column;
   flex: 1;
   height: 100%;
-} */
+  align-items: center;
+}
 
-/* .extracirriculars-line {
+.extracirriculars-line {
+  width: 80%;
   display: flex;
   flex-direction: row;
   justify-content: space-between;
-} */
+  margin: 3rem;
+}
 
-/* .extracirriculars-box {
+.extracirriculars-box {
   display: flex;
   border:2px solid black;
   flex: 1;
   align-items: center;
   justify-content: center;
-} */
+  margin: 3rem;
+}
