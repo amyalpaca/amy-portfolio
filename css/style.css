@@ -103,6 +103,8 @@ p {
     align-items: center;
     border-radius: 2rem;
     padding: 2rem;
+    box-shadow: 5px 5px 10px 2px rgb(0 0 0 / 0.8);
+
 }
 
 
