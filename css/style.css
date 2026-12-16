@@ -103,7 +103,8 @@ p {
 
 .nameplate {
     background-color: #8A9DB1;
-    height: 30%;
+    min-height: 30%;
+    height: auto;
     width: 70%;
     margin-top: 10rem;
     
