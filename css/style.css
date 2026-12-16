@@ -198,7 +198,7 @@ p {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
-  margin: 3rem;
+  margin: 10px;
 }
 
 .extracirriculars-box {
@@ -207,8 +207,10 @@ p {
   flex: 1;
   align-items: center;
   justify-content: center;
-  margin: 3rem;
+  margin: 9px;
   border-radius: 3px;
+  background-color: #ECC5C6;
+  border-radius: 10px;
 }
 
 
