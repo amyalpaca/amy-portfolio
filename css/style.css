@@ -79,6 +79,15 @@ p {
   line-height: 27px;
 }
 
+.aboutme-text,
+.skillbox,
+.experience-box,
+.extracirriculars-box {
+  min-width: 0;
+  text-align: center;
+  overflow-wrap: break-word;
+}
+
 #aboutme {
     background-image: url(../images/alpacas-cute.png);
     background-size: cover;
