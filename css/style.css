@@ -55,23 +55,23 @@ section{
 }
 
 h1 {
-  font-size: 5.61rem;
+  font-size: clamp(2.5rem, 4vw + 1.5rem, 5.61rem);
 }
 
 h2 {
-  font-size: 4.209rem;
+  font-size: clamp(2rem, 3vw + 1.2rem, 4.209rem);
 }
 
 h3 {
-  font-size: 3.157rem;
+  font-size: clamp(1.65rem, 2vw + 1rem, 3.157rem);
 }
 
 h4 {
-  font-size: 2.369rem;
+  font-size: clamp(1.35rem, 1.2vw + 0.85rem, 2.369rem);
 }
 
 h5 {
-  font-size: 1.777rem;
+  font-size: clamp(1.15rem, 0.7vw + 0.8rem, 1.777rem);
 }
 
 p {
