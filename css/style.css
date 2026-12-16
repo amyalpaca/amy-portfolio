@@ -79,6 +79,17 @@ p {
   line-height: 27px;
 }
 
+a,
+a:visited,
+a:active {
+  text-decoration: none;
+  color: #4A90E2;
+}
+
+a:hover {
+  text-shadow: 0 2px 6px rgba(59, 122, 158, 0.45);;
+}
+
 .aboutme-text,
 .skillbox,
 .experience-box,
