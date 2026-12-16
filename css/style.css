@@ -180,6 +180,7 @@ p {
 
 .experience-box {
   border:2px solid #BA1B1D;
+  background-color: #FAF6F5;
   width: 80%;
   display: flex;
   justify-content: center;
